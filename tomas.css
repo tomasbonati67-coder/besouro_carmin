@@ -1,0 +1,25 @@
+ p{ 
+    font-style: italic;
+}
+   
+#secao{
+    background-color: aqua;
+} 
+.conteiner p{
+
+color: rgb(255, 0, 76);}
+
+.conteiner{
+    border: 5px solid black;
+    padding: 20px;
+    width: 200px;
+    margin: 15px;
+}
+
+.conteiner+p {
+    border: 5px solid black;
+    padding: 20px;
+    width: 200px;
+    margin: 15px;
+    box-sizing: border-box;
+}
